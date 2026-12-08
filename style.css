@@ -1,0 +1,62 @@
+* {
+    outline: 1px solid palevioletred;
+}
+
+body{
+    background-color: rgb(240, 239, 235);
+    font-family: sans-serif, 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    background-color:cadetblue;
+    color:white;
+    padding: 15px 8px;
+    border-radius: 5px;
+    border-bottom:4px wheat solid;
+}
+
+ul {
+    padding: 20px;
+    list-style: none;
+    
+}
+.recipes_menu li{
+    background-color: cadetblue;
+    margin-bottom:5px;
+    border-radius: 5px;
+    border-bottom:4px wheat solid;
+    color: white;
+    font-weight: 600;
+}
+
+.ingredients li{
+    margin-bottom: 8px;
+
+
+}
+
+ul li a {
+    color: white;
+    text-decoration-line: none;
+    display: block;
+    padding: 20px;
+}
+
+img {
+    width: 350px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+.back_button{
+    display: block;
+    margin: 20px;
+    padding: 20px;
+    background-color: cadetblue;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    width: 150px;
+    border-bottom:4px wheat solid;
+}
